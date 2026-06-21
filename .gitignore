@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# 生成物（再実行で作り直せるのでコミットしない）
+data/*.csv
+outputs/*.npz
+outputs/*.csv
+outputs/figures/*.png
