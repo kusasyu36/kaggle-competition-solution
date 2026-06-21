@@ -51,6 +51,11 @@ pytest
 - `outputs/oof_preds.npz` `ensemble_preds.npz`（中間予測）
 - `outputs/submission.csv`（Kaggle 形式の提出ファイル）
 
+## 結果（合成データ）
+- 各モデルの交差検証 AUC: ロジスティック回帰 **0.73** / RandomForest 0.71 / HistGradientBoosting 0.69。
+- 擬似リーダーボード（退避した正解で採点）AUC **0.71**。
+- OOF を使った加重平均／スタッキングで単体ベスト以上を確認。pytest **11件 全green**。
+
 ## 注意
 合成データなので絶対スコアに意味はない。学ぶべきは **CV と LB が連動すること**
 （手元の模試で良ければ本番でも良い ＝ 検証設計が正しい）と、**アンサンブルが単体を上回る**こと。
